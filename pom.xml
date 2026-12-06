@@ -6,7 +6,7 @@
 
     <groupId>app.carburo.utils</groupId>
     <artifactId>fuel-station-http-library</artifactId>
-    <version>1.0</version>
+    <version>1.0.1</version>
     <packaging>jar</packaging>
 
     <name>fuel-station-http-library</name>
